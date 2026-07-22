@@ -12,9 +12,9 @@ export default function EmergencyBanner() {
           <h2 className="font-display text-5xl sm:text-7xl lg:text-8xl text-white tracking-tight leading-none mb-6">STUCK RIGHT NOW?</h2>
           <p className="text-white text-lg sm:text-xl max-w-2xl mx-auto mb-10">Don't wait. Every minute stranded is a minute too long. Call now and we'll dispatch immediately.</p>
 
-          <a href="tel:+12505551234" className="emergency-pulse inline-flex items-center justify-center gap-4 bg-obsidian-900 hover:bg-black text-white font-bold text-2xl sm:text-4xl font-display tracking-wide px-10 sm:px-16 py-6 sm:py-8 rounded transition-colors min-h-[64px]">
+          <a href="tel:+17785575563" className="emergency-pulse inline-flex items-center justify-center gap-4 bg-obsidian-900 hover:bg-black text-white font-bold text-2xl sm:text-4xl font-display tracking-wide px-10 sm:px-16 py-6 sm:py-8 rounded transition-colors min-h-[64px]">
             <Phone className="w-8 h-8 sm:w-10 sm:h-10" />
-            (250) 555-1234
+            (778) 557-5563
           </a>
 
           <p className="text-white/80 text-sm mt-6 font-medium">Available 24 hours · 7 days a week · 365 days a year</p>

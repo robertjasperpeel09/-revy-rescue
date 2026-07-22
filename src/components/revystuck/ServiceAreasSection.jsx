@@ -45,7 +45,7 @@ export default function ServiceAreasSection() {
               </motion.div>
             ))}
             <div className="bg-orange/10 border border-orange/30 rounded p-5">
-              <p className="text-white text-sm font-medium">Outside these areas? We travel for recoveries throughout BC. <a href="tel:+12505551234" className="text-orange font-bold underline">Call to confirm.</a></p>
+              <p className="text-white text-sm font-medium">Outside these areas? We travel for recoveries throughout BC. <a href="tel:+17785575563" className="text-orange font-bold underline">Call to confirm.</a></p>
             </div>
           </div>
 

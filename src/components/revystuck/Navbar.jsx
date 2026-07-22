@@ -38,11 +38,11 @@ export default function Navbar() {
           </div>
 
           <div className="flex items-center gap-3">
-            <a href="tel:+12505551234" className="emergency-pulse hidden sm:inline-flex items-center gap-2 bg-orange hover:bg-orange-600 text-white font-bold text-sm px-5 py-3 rounded transition-colors min-h-[48px]">
+            <a href="tel:+17785575563" className="emergency-pulse hidden sm:inline-flex items-center gap-2 bg-orange hover:bg-orange-600 text-white font-bold text-sm px-5 py-3 rounded transition-colors min-h-[48px]">
               <Phone className="w-4 h-4" />
               DISPATCH NOW
             </a>
-            <a href="tel:+12505551234" className="sm:hidden emergency-pulse inline-flex items-center justify-center bg-orange hover:bg-orange-600 text-white rounded-full w-12 h-12 min-h-[48px] transition-colors">
+            <a href="tel:+17785575563" className="sm:hidden emergency-pulse inline-flex items-center justify-center bg-orange hover:bg-orange-600 text-white rounded-full w-12 h-12 min-h-[48px] transition-colors">
               <Phone className="w-5 h-5" />
             </a>
             <button onClick={() => setMobileOpen(!mobileOpen)} className="lg:hidden text-white p-2 min-h-[48px] min-w-[48px] flex items-center justify-center">

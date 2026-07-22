@@ -33,7 +33,7 @@ export default function HeroSection() {
           </motion.p>
 
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.8 }} className="flex flex-col sm:flex-row gap-4">
-            <a href="tel:+12505551234" className="emergency-pulse inline-flex items-center justify-center gap-3 bg-orange hover:bg-orange-600 text-white font-bold text-lg px-8 py-4 rounded transition-colors min-h-[56px]">
+            <a href="tel:+17785575563" className="emergency-pulse inline-flex items-center justify-center gap-3 bg-orange hover:bg-orange-600 text-white font-bold text-lg px-8 py-4 rounded transition-colors min-h-[56px]">
               <Phone className="w-5 h-5" />
               CALL NOW
             </a>

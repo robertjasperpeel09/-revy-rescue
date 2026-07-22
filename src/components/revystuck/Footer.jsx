@@ -14,7 +14,7 @@ export default function Footer() {
           <div>
             <h4 className="text-white text-sm font-bold uppercase tracking-widest mb-4">Contact</h4>
             <ul className="space-y-3">
-              <li><a href="tel:+12505551234" className="flex items-center gap-3 text-obsidian-200 hover:text-orange text-sm transition-colors min-h-[48px]"><Phone className="w-4 h-4 text-orange" /> (250) 555-1234</a></li>
+              <li><a href="tel:+17785575563" className="flex items-center gap-3 text-obsidian-200 hover:text-orange text-sm transition-colors min-h-[48px]"><Phone className="w-4 h-4 text-orange" /> (778) 557-5563</a></li>
               <li><a href="mailto:dispatch@revystuck.ca" className="flex items-center gap-3 text-obsidian-200 hover:text-orange text-sm transition-colors min-h-[48px]"><Mail className="w-4 h-4 text-orange" /> dispatch@revystuck.ca</a></li>
               <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-obsidian-200 hover:text-orange text-sm transition-colors min-h-[48px]"><Facebook className="w-4 h-4 text-orange" /> Facebook</a></li>
             </ul>
@@ -32,7 +32,7 @@ export default function Footer() {
 
           <div>
             <h4 className="text-white text-sm font-bold uppercase tracking-widest mb-4">Emergency</h4>
-            <a href="tel:+12505551234" className="emergency-pulse inline-flex items-center justify-center gap-2 bg-orange hover:bg-orange-600 text-white font-bold px-6 py-4 rounded w-full transition-colors min-h-[56px]">
+            <a href="tel:+17785575563" className="emergency-pulse inline-flex items-center justify-center gap-2 bg-orange hover:bg-orange-600 text-white font-bold px-6 py-4 rounded w-full transition-colors min-h-[56px]">
               <Phone className="w-5 h-5" />
               CALL NOW
             </a>
